@@ -1,0 +1,4 @@
+---
+layout: null
+---
+{% capture site_page %}{% include_relative dist/index.html %}{% endcapture %}{{ site_page | replace: 'href="style.css"', 'href="dist/style.css"' | replace: 'src="app.js"', 'src="dist/app.js"' }}
